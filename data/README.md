@@ -23,7 +23,7 @@ python scripts/download_data.py --subset pneumoniamnist dermamnist --size 28
 | 子集 | 类别 | train | val | test | 本项目的 val 切分 |
 | --- | --- | --- | --- | --- | --- |
 | PneumoniaMNIST | 2（normal / pneumonia） | 4708 | 524 | 624 | 262 `val_sel` + 262 `val_cal` |
-| DermaMNIST | 7 | 7007 | 1002 | 2005 | 501 `val_sel` + 501 `val_cal` |
+| DermaMNIST | 7 | 7007 | 1003 | 2005 | 502 `val_sel` + 501 `val_cal` |
 
 `val` 的切分按类别分层、由运行种子控制（`bsce_gra.data._stratified_split`），切分结果写入
 每次运行的 `data_stats.json`，可复算。
