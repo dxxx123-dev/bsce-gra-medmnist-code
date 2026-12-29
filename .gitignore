@@ -1,0 +1,44 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments and tools
+.venv/
+.venv312/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data and generated artifacts
+data/raw/
+data/processed/
+data/medmnist/
+runs/
+outputs/
+results/raw/
+artifacts/
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Notebook checkpoints and OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Office lock files
+~$*.docx
+~$*.xlsx

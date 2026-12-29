@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bsce-gra-medmnist"
+version = "0.1.0"
+description = "Course-scale reproduction of BSCE-GRA on MedMNIST with calibration and selective prediction"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { file = "LICENSE" }
+authors = [{ name = "Deep Learning Course Project Team" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "pyyaml>=6.0",
+    "medmnist>=3.0",
+    "tqdm>=4.66",
+    "torch>=2.1",
+    "torchvision>=0.16",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+    "ruff>=0.8",
+]
+
+[project.scripts]
+bsce-gra = "bsce_gra.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bsce_gra"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "C4", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config"
+testpaths = ["tests"]
+markers = ["slow: end-to-end smoke tests that need a tiny training run"]
+
+[tool.coverage.run]
+source = ["bsce_gra"]
+branch = true

@@ -1,0 +1,476 @@
+{
+  "accuracy": {
+    "derma_bsce": {
+      "baseline": "derma_bsce",
+      "comparisons": {
+        "derma_bsce_gra": {
+          "ci_high": 0.004156275976724855,
+          "ci_low": -0.011138819617622567,
+          "mean_delta": -0.003346217788861181,
+          "prob_gain": 0.1895,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_ce": {
+          "ci_high": 0.01430590191188693,
+          "ci_low": -0.001995012468827939,
+          "mean_delta": 0.006316209476309227,
+          "prob_gain": 0.926,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_focal": {
+          "ci_high": 0.006982543640897787,
+          "ci_low": -0.008478802992518688,
+          "mean_delta": -0.0006024937655860352,
+          "prob_gain": 0.43,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "accuracy"
+    },
+    "derma_ce": {
+      "baseline": "derma_ce",
+      "comparisons": {
+        "derma_bsce": {
+          "ci_high": 0.001995012468827939,
+          "ci_low": -0.014305901911886975,
+          "mean_delta": -0.006316209476309227,
+          "prob_gain": 0.07,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_bsce_gra": {
+          "ci_high": -0.0021612635078969524,
+          "ci_low": -0.01762261014131335,
+          "mean_delta": -0.009820282626766418,
+          "prob_gain": 0.008,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_focal": {
+          "ci_high": 0.0006650041562759798,
+          "ci_low": -0.01496259351620947,
+          "mean_delta": -0.00705394846217789,
+          "prob_gain": 0.034,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "accuracy"
+    },
+    "pneumonia_bsce": {
+      "baseline": "pneumonia_bsce",
+      "comparisons": {
+        "pneumonia_bsce_gra": {
+          "ci_high": -0.003739316239316262,
+          "ci_low": -0.0229700854700855,
+          "mean_delta": -0.013203525641025643,
+          "prob_gain": 0.0005,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_ce": {
+          "ci_high": 0.00482104700854699,
+          "ci_low": -0.016559829059829074,
+          "mean_delta": -0.005567574786324787,
+          "prob_gain": 0.1425,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_focal": {
+          "ci_high": 0.0,
+          "ci_low": -0.01762820512820514,
+          "mean_delta": -0.008563034188034191,
+          "prob_gain": 0.023,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "accuracy"
+    },
+    "pneumonia_ce": {
+      "baseline": "pneumonia_ce",
+      "comparisons": {
+        "pneumonia_bsce": {
+          "ci_high": 0.016559829059829074,
+          "ci_low": -0.004821047008547062,
+          "mean_delta": 0.005567574786324787,
+          "prob_gain": 0.8385,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_bsce_gra": {
+          "ci_high": 0.0010683760683760646,
+          "ci_low": -0.017094017094017106,
+          "mean_delta": -0.008013621794871795,
+          "prob_gain": 0.0385,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_focal": {
+          "ci_high": 0.005876068376068355,
+          "ci_low": -0.011752136752136785,
+          "mean_delta": -0.003191239316239316,
+          "prob_gain": 0.227,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "accuracy"
+    }
+  },
+  "aurc": {
+    "derma_bsce": {
+      "baseline": "derma_bsce",
+      "comparisons": {
+        "derma_bsce_gra": {
+          "ci_high": 0.004916329083361355,
+          "ci_low": -0.0004461685649578542,
+          "mean_delta": 0.0021835052154546017,
+          "prob_gain": 0.0495,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_ce": {
+          "ci_high": 0.00027858671342236615,
+          "ci_low": -0.005581414946916208,
+          "mean_delta": -0.0025832873562762833,
+          "prob_gain": 0.96,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_focal": {
+          "ci_high": 0.004162460526261554,
+          "ci_low": -0.0014189245461543496,
+          "mean_delta": 0.001375864724497376,
+          "prob_gain": 0.1615,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "aurc"
+    },
+    "derma_ce": {
+      "baseline": "derma_ce",
+      "comparisons": {
+        "derma_bsce": {
+          "ci_high": 0.005581414946916203,
+          "ci_low": -0.00027858671342236767,
+          "mean_delta": 0.0025832873562762833,
+          "prob_gain": 0.04,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_bsce_gra": {
+          "ci_high": 0.00755738715691059,
+          "ci_low": 0.0020073884224414574,
+          "mean_delta": 0.004832844491853052,
+          "prob_gain": 0.0,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_focal": {
+          "ci_high": 0.006798375119737076,
+          "ci_low": 0.001443633238466985,
+          "mean_delta": 0.0040446384629195115,
+          "prob_gain": 0.0005,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "aurc"
+    },
+    "pneumonia_bsce": {
+      "baseline": "pneumonia_bsce",
+      "comparisons": {
+        "pneumonia_bsce_gra": {
+          "ci_high": 0.0021017105862524807,
+          "ci_low": -0.003907142555207596,
+          "mean_delta": -0.0006819893124465967,
+          "prob_gain": 0.65,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_ce": {
+          "ci_high": 0.0036415057423149723,
+          "ci_low": -0.003516682727715059,
+          "mean_delta": 0.00010008750113023867,
+          "prob_gain": 0.4585,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_focal": {
+          "ci_high": 0.0007755488694581018,
+          "ci_low": -0.005345002001868927,
+          "mean_delta": -0.0018999906564958172,
+          "prob_gain": 0.9,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "aurc"
+    },
+    "pneumonia_ce": {
+      "baseline": "pneumonia_ce",
+      "comparisons": {
+        "pneumonia_bsce": {
+          "ci_high": 0.0035166827277150585,
+          "ci_low": -0.003641505742314979,
+          "mean_delta": -0.00010008750113023867,
+          "prob_gain": 0.5415,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_bsce_gra": {
+          "ci_high": 0.001645902670193106,
+          "ci_low": -0.0036937555302482545,
+          "mean_delta": -0.0007862224082476639,
+          "prob_gain": 0.7065,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_focal": {
+          "ci_high": 0.00025421357700603105,
+          "ci_low": -0.004838929106278784,
+          "mean_delta": -0.00204927171041417,
+          "prob_gain": 0.9555,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "aurc"
+    }
+  },
+  "ece": {
+    "derma_bsce": {
+      "baseline": "derma_bsce",
+      "comparisons": {
+        "derma_bsce_gra": {
+          "ci_high": 0.0004488263069245667,
+          "ci_low": -0.015551713682147542,
+          "mean_delta": -0.0076198193788900035,
+          "prob_gain": 0.969,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_ce": {
+          "ci_high": -0.00010339478168605805,
+          "ci_low": -0.0469999477032538,
+          "mean_delta": -0.024574526858874783,
+          "prob_gain": 0.975,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_focal": {
+          "ci_high": -0.01578887500903158,
+          "ci_low": -0.03385284889046588,
+          "mean_delta": -0.025209650624099366,
+          "prob_gain": 1.0,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "ece"
+    },
+    "derma_ce": {
+      "baseline": "derma_ce",
+      "comparisons": {
+        "derma_bsce": {
+          "ci_high": 0.046999947703253796,
+          "ci_low": 0.0001033947816860433,
+          "mean_delta": 0.024574526858874783,
+          "prob_gain": 0.025,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_bsce_gra": {
+          "ci_high": 0.03781917828605113,
+          "ci_low": -0.005589026188042764,
+          "mean_delta": 0.016066840562542727,
+          "prob_gain": 0.079,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "derma_focal": {
+          "ci_high": 0.01976865847942634,
+          "ci_low": -0.021777032053876894,
+          "mean_delta": -0.0009983047365745906,
+          "prob_gain": 0.537,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "ece"
+    },
+    "pneumonia_bsce": {
+      "baseline": "pneumonia_bsce",
+      "comparisons": {
+        "pneumonia_bsce_gra": {
+          "ci_high": 0.017674996317006045,
+          "ci_low": -0.003936732257119366,
+          "mean_delta": 0.007017294784960074,
+          "prob_gain": 0.101,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_ce": {
+          "ci_high": 0.06983799450258672,
+          "ci_low": 0.042058969215036206,
+          "mean_delta": 0.056278661109475235,
+          "prob_gain": 0.0,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_focal": {
+          "ci_high": 0.023763638987150188,
+          "ci_low": 0.0018871994848307482,
+          "mean_delta": 0.012760689337793578,
+          "prob_gain": 0.012,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "ece"
+    },
+    "pneumonia_ce": {
+      "baseline": "pneumonia_ce",
+      "comparisons": {
+        "pneumonia_bsce": {
+          "ci_high": -0.04205896921503623,
+          "ci_low": -0.06983799450258674,
+          "mean_delta": -0.056278661109475235,
+          "prob_gain": 1.0,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_bsce_gra": {
+          "ci_high": -0.03743716417374013,
+          "ci_low": -0.06058066923521523,
+          "mean_delta": -0.049772128800758056,
+          "prob_gain": 1.0,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        },
+        "pneumonia_focal": {
+          "ci_high": -0.032248334170311206,
+          "ci_low": -0.05412584343829597,
+          "mean_delta": -0.04360170588850912,
+          "prob_gain": 1.0,
+          "seeds": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "metric": "ece"
+    }
+  }
+}

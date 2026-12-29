@@ -1,0 +1,41 @@
+# 实验矩阵：批量运行 10 个配置 × 3 个种子。
+threads_per_job: 5
+output_dir: results/raw
+log_dir: results/logs
+
+experiments:
+  # ---------------- Main grid: 4 losses x 2 datasets x 3 seeds ----------------
+  - config: configs/pneumonia_ce.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/pneumonia_focal.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/pneumonia_bsce.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/pneumonia_bsce_gra.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/derma_ce.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/derma_focal.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/derma_bsce.yaml
+    seeds: [1, 2, 3]
+    tag: main
+  - config: configs/derma_bsce_gra.yaml
+    seeds: [1, 2, 3]
+    tag: main
+
+  # ---------------- Ablation 1: exponent of the generalised Brier score -------
+  - config: configs/pneumonia_bsce_gra_a1b1.yaml
+    seeds: [1, 2, 3]
+    tag: ablation-exponent
+  - config: configs/pneumonia_bsce_gra_a2b1.yaml
+    seeds: [1, 2, 3]
+    tag: ablation-exponent
+
+

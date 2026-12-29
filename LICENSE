@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Deep Learning Course Project Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party components and their licences
+-------------------------------------------------------------------------------
+
+This repository ports the loss formulation of
+
+    Jinxu Lin et al., "Uncertainty Weighted Gradients for Model Calibration",
+    CVPR 2025.  Reference implementation: https://github.com/Jinxu-Lin/BSCE-GRA
+    (MIT License, Copyright (c) 2020 Torr Vision Group)
+
+The reference implementation is NOT copied into this repository; the losses in
+`src/bsce_gra/losses.py` were written for this project from the paper's
+equations and cross-checked against the reference code. MedMNIST v2
+(https://medmnist.com/, CC BY 4.0) provides the datasets. Evaluated data and any
+derived artefacts remain subject to the original dataset licence.

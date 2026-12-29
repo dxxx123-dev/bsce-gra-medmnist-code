@@ -1,0 +1,40 @@
+# PneumoniaMNIST：梯度级加权的 BSCE-GRA（主方法）。
+name: pneumonia_bsce_gra
+seed: 1
+output_dir: results/raw
+
+data:
+  name: pneumoniamnist
+  size: 28
+  root: data/medmnist
+  batch_size: 128
+  num_workers: 0
+  val_cal_fraction: 0.5
+  augmentation: true
+  download: true
+
+model:
+  name: smallcnn
+  width: 32
+  dropout: 0.1
+
+optim:
+  name: sgd
+  lr: 0.05
+  momentum: 0.9
+  weight_decay: 0.0005
+  epochs: 25
+  scheduler: cosine
+  warmup_epochs: 2
+  amp: true
+  grad_clip: 0.0
+  early_stop_patience: 0
+  select: final
+
+loss:
+  name: bsce_gra
+  gamma: 2.0
+  norm: 2.0
+
+tags: [main, method, pneumoniamnist]
+notes: "Gradient-level weighting: L = stopgrad(ugBS) * CE."
