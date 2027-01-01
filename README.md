@@ -58,9 +58,24 @@ python -m bsce_gra.cli matrix --matrix configs/matrix.yaml --jobs 3
 
 # 将原始结果汇总成表格
 python -m bsce_gra.cli aggregate --raw-dir results/raw --out-dir results/tables
+
+# 生成报告里的图（输入是上一步的 results/raw，需在全部实验之后执行）
+python scripts/make_figures.py --raw-dir results/raw --out-dir results/figures
 ```
 
 每次实验会在 `results/raw/<name>_seed<k>/` 下保存配置、训练日志、检查点、指标和预测结果。不同的子命令可以通过 `--help` 查看参数。
+
+### 预期输出
+
+| 步骤 | 位置 | 预期内容 |
+| --- | --- | --- |
+| 冒烟运行 | `results/smoke/smoke_seed1/` | 7 个文件：`config.yaml`、`data_stats.json`、`history.jsonl`、`metrics.json`、`model.pt`、`predictions.npz`、`timing.json`；终端末尾打印一份含 `ece`、`aurc`、`coverage@risk_0.05` 等字段的 JSON |
+| 单个完整实验 | `results/raw/<config>_seed<k>/` | 同上 7 个文件；`history.jsonl` 有 25 行（每 epoch 一行）；PneumoniaMNIST 单次约 180 秒，DermaMNIST 约 265 秒（CPU） |
+| 全部实验 | `results/raw/` | 30 个 `<config>_seed<k>/` 目录（10 个配置 × 3 个种子），`--jobs 3` 在 CPU 上约 30–35 分钟 |
+| 汇总 | `results/tables/` | `runs.csv`（逐 run，含 `parameters`、`train_seconds`、`temperature`）、`summary_pneumoniamnist.csv`、`summary_dermamnist.csv`、`selective_summary.csv`、`temperature_size.csv` 与 `temperature_size_summary.csv`、`bootstrap.json` |
+| 绘图 | `results/figures/` | 11 张 PNG：两个子集的可靠性图、风险—覆盖曲线、训练曲线、误差—置信度分布，加 `ece_bars.png`、`accuracy_vs_ece.png`、`exponent_ablation.png` |
+
+绘图脚本的输入是 `results/raw/<run>/metrics.json` 与 `predictions.npz`，这两个文件不入库（见 `.gitignore`），所以必须在 `matrix` 之后运行；只传入单次运行的目录时，缺少的子集和消融图会被跳过，实际只生成 6 张。仓库里已提交的 `results/figures/` 即由上述流程生成，可直接对照。
 
 ## 实验结果
 
