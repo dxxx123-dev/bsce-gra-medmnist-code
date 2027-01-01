@@ -5,7 +5,7 @@
 
 ## 运行环境
 
-- 代码版本：仓库 `main` 分支提交 `77403c2`。`results/` 下的指标、日志与图均由该版本产出。
+- 代码版本：`v1.0.0` 标签（PR #1 合并后的 `main`）。`results/` 下的指标与日志由 `77403c2` 产出，其后仅新增绘图模块、matplotlib 依赖与文档，训练、评测与汇总代码未变。
 - 软件：Windows，Python 3.12.6，PyTorch 2.16.0（CPU 构建），NumPy 2.5.5；完整依赖见 `requirements.lock`。
 - 硬件：CPU，无 GPU（`optim.amp: false`），因此 `peak_gpu_memory_mb` 恒为 0。
 - 配方：种子 1/2/3；25 epoch；`optim.select: final`（不做早停）；batch 128；lr 0.05；weight decay 5e-4；ECE 分箱 15。
